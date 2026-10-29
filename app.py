@@ -19,7 +19,7 @@ with open('scaler.pkl', 'rb') as file:
     scaler = pickle.load(file)
 
 
-## streamlit app
+##  streamlit  app
 st.title('Customer Churn PRediction')
 
 # User input
